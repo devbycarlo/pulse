@@ -115,8 +115,12 @@
 }
 .accordion-header:hover { background: rgba(255,255,255,0.03); }
 .accordion-title-wrap { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
-.accordion-title-wrap h2 { margin: 0; }
-.accordion-summary { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.accordion-title-wrap h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.15;
+}
+.accordion-summary { font-size: 1.9rem; color: var(--text-muted); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .accordion-chevron {
   font-size: 1.1rem;
   color: #cbd5e1;
@@ -171,6 +175,9 @@
   transition: border-color 0.2s, background-color 0.2s;
 }
 .input-group input[type="text"] { text-align: left; padding-left: 0.75rem; }
+.input-group label[for="name"] { font-size: 0.95rem; }
+.input-group input#name { font-size: 1.9rem; font-weight: 700; }
+.input-group input#name:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .input-group input:focus { border-color: var(--accent); }
 .input-group input:disabled { opacity: 0.55; }
 
