@@ -176,7 +176,6 @@
 }
 .input-group input[type="text"] { text-align: left; padding-left: 0.75rem; }
 .input-group label[for="name"] { font-size: 0.95rem; }
-.input-group input#name { font-size: 1.9rem; font-weight: 700; }
 .input-group input#name:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .input-group input:focus { border-color: var(--accent); }
 .input-group input:disabled { opacity: 0.55; }
